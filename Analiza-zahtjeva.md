@@ -43,3 +43,43 @@
 | D-1 | Administrator | Inicijator | F-01.1, F-01.2, F-01.3, F-04.1, F-04.2, F-04.3, F-07.2, F-10, F-11.1, F-15, F-16|
 | D-2 | Instruktor | Inicijator | F-01.1, F-01.2, F-01.3, F-03.1, F-03.2, F-03.3, F-03.4, F-03.5, F-03.6, F-07.1, F-09.1, F-09.2, F-09.3, F-09.4, F-09.5, F-10, F-11.1, F-11.2, F-12, F-14, F-15, F-16|
 | D-3 | Polaznik | Inicijator | F-01.1, F-01.2, F-01.3, F-02.1, F-02.2, F-06, F-07.1, F-08, F-09.1, F-09.2, F-09.3, F-09.4, F-09.5, F-10, F-11.1, F-11.2, F-12, F-13.1, F-13.2, F-14, F-15, F-16 |
+
+## Nefunkcionalni zahtjevi
+
+### Zahtjevi za održavanje
+
+| ID zahtjeva | Opis | Prioritet |
+| -------- | ------- | ------- |
+| NF-1.1 | Sustav mora biti jednostavan za održavanje i nadogradnju s jasnim uputama za administratore i programere. | Visok |
+| NF-1.2 | Platforma treba biti dostupna 24/7 uz iznimku planiranog održavanja. | Visok |
+| NF-1.3 | Downtime zbog ažuriranja ili implementacije novih značajki ne smije trajati duže od 2 sata. | Srednji |
+| NF-1.4 | Sustav mora imati implementirane sigurnosne kopije. | Srednji |
+
+### Zahtjevi za sigurnost
+
+| ID zahtjeva | Opis | Prioritet |
+| -------- | ------- | ------- |
+| NF-2.1 | Korisnički podaci trebaju biti pohranjeni na sigurnoj lokaciji koja podatke štiti enkripcijom u prijenosu (TLS) i mirovanju. | Visok |
+| NF-2.2 | Lozinke za prijavu u sustav moraju biti duge minimalno 8 znakova, od kojih je barem jedno veliko slovo, jedan broj i jedan specijalni znak. | Visok |
+| NF-2.3 | Sustav mora koristiti OAuth 2.0 za autentikaciju s granularnim ulogama i audit logom. | Visok |
+| NF-2.4 | Sustav mora biti u skladu s GDPR zahtjevima, uključujući jasne privole za korištenje podataka, pravo na brisanje i izvoz podataka te minimizaciju i pseudonimizaciju podataka gdje je moguće. | Visok |
+| NF-2.5 | Sustav mora implementirati rotaciju ključeva za enkripciju. | Visok |
+| NF-2.6 | Sustav mora uključivati zaštite poput ograničenja zahtjeva (rate limiting), detekcije anomalija i zaštite od zlouporaba. | Srednji |
+
+### Zahtjevi za performanse
+
+| ID zahtjeva | Opis | Prioritet |
+| -------- | ------- | ------- |
+| NF-3.1 | Korisniku se mora omogućiti prijava u sustav koja ne traje duže od 3 sekunde. | Visok |
+| NF-3.2 | Pretraživanje i filtriranje sadržaja prema zadanim kriterijima treba biti provedeno unutar 5 sekundi. | Visok |
+| NF-3.3 | Platforma mora biti sposobna podnijeti povećanje broja korisnika, sadržaja i live radionica bez degradacije performansi. | Visok |
+| NF-3.4 | Vrijeme učitavanja video sadržaja ne smije prelaziti 10 sekundi za prosječnu internetsku vezu (min. 20 Mbps). | Srednji |
+| NF-3.5 | Live radionice moraju podržavati minimalno 25 istovremenih sudionika bez gubitka kvalitete prijenosa. | Visok |
+
+### Zahtjevi za upotrebljivost
+
+| ID zahtjeva | Opis | Prioritet |
+| -------- | ------- | ------- |
+| NF-4.1 | Aplikacija mora biti responzivna i prilagođena različitim veličinama ekrana kako bi korisnici na različitim uređajima imali podjednako efikasnu i upotrebljivu aplikaciju. | Visok |
+| NF-4.2 | Korisničko sučelje mora biti intuitivno i lako za korištenje, s jasnom navigacijom između tečajeva, modula i lekcija. | Visok |
+| NF-4.3 | Sustav mora pružati jasne poruke o greškama i uputstva za njihovo rješavanje. | Srednji |
