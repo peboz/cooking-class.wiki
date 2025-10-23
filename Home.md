@@ -11,8 +11,8 @@
 ## Fakultet elektrotehnike i računarstva
 # Naziv projekta
 
-##### Tim: <TG07.1>
-##### Ime tima
+##### Tim: <TG06.4>
+##### Gurmania
 
 ##### Nastavnik: Vlado Sruk
 
