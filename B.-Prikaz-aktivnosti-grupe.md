@@ -19,6 +19,24 @@
 * Datum: 22. listopada 2025.
 * Prisutni: L. Barać, P. Božanović, J. Gale, S. Tadić, I. N. Vidović, T. Vladimir
 * Teme
-> * početak dokumentacije
+> * početak dokumentacije, razrada funkcionalnih i nefunkcionalnih zahtjeva
 > * početak baze
 > * upoznavanje s gitom
+
+
+4. sastanak
+* Datum: 24. listopada 2025.
+* Prisutni: L. Barać, P. Božanović, J. Gale, S. Tadić, I. N. Vidović, T. Vladimir, S. Kendjel
+* Teme
+> * komentiranje zahtjeva
+> * dokumentiranje zahtjeva
+
+
+5. sastanak
+* Datum: 28. listopada 2025.
+* Prisutni: L. Barać, P. Božanović, J. Gale, S. Tadić, I. N. Vidović, T. Vladimir
+* Teme
+> * potvrda točnosti napravljene baze
+> * dogovor oko izgleda stranice
+> * dogovoreni interni rokovi za implementiranje prvih funkcija
+> * razrada logotipa aplikacije
