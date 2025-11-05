@@ -54,7 +54,7 @@
 # Plan rada
 
 | Aktivnost/Komponenta | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 | T10 | T11 | T12 | T13 | Odgovorni |
-| ---- |:--------------------- |:------- |:---------- |
+| -------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
 |  Organiziranje tima | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
 |  Postavljanje Git-a | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | PB |
 |  Biranje tehnologije | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | PB |
@@ -66,7 +66,7 @@
 # Tablica aktivnosti
 
 | Aktivnost/Komponenta | LB | PB | JG | ST | INV | TV | Ukupno sati |
-| ---- |:--------------------- |:------- |:---------- |
+| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 |  Organiziranje tima | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 |  Opis projektnog zadatka | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 |  Funkcionalni zahtjevi | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
