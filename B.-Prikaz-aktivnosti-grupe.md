@@ -40,3 +40,13 @@
 > * dogovor oko izgleda stranice
 > * dogovoreni interni rokovi za implementiranje prvih funkcija
 > * razrada logotipa aplikacije
+
+
+
+6. sastanak
+* Datum: 31. listopada 2025.
+* Prisutni: L. Barać, P. Božanović, J. Gale, S. Tadić, I. N. Vidović, T. Vladimir, S. Kendjel
+* Teme
+> * provjera detalja i specifikacija autentifikacije
+> * komentiranje dosadašnjeg rada i dogovor oko daljnjih ciljeva
+
