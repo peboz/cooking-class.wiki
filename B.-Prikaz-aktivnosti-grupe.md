@@ -55,17 +55,38 @@
 
 | Aktivnost/Komponenta | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 | T10 | T11 | T12 | T13 | Odgovorni |
 | ---- |:--------------------- |:------- |:---------- |
-|  Organiziranje tima | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | INV |
-|  Organiziranje tima | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | INV |
-|  Organiziranje tima | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | INV |
-|  Organiziranje tima | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | INV |
-|  Organiziranje tima | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | INV |
+|  Organiziranje tima | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
+|  Postavljanje Git-a | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | PB |
+|  Biranje tehnologije | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | PB |
+|  Pisanje opisa projekta | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | ST |
+|  Pravljenje baze podataka | 0 | 0 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | JG, TV |
+|  ... | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
+
 
 # Tablica aktivnosti
 
-| Rev. | Opis promjene/dodatka | Autori  | Datum      |
+| Aktivnost/Komponenta | LB | PB | JG | ST | INV | TV | Ukupno sati |
 | ---- |:--------------------- |:------- |:---------- |
-|  0.1 | Dodan predložak | Petar Božanović | 20.10.2025|
+|  Organiziranje tima | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Opis projektnog zadatka | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Funkcionalni zahtjevi | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Opis pojedinih obrazaca | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Dijagram obrazaca | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Sekvencijski dijagrami | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Opis ostalih zahtjeva | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Arhitektura i dizajn sustava | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Baza podataka | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Dijagram razreda | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Dijagram stanja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Dijagram aktivnosti | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Dijagram komponenti | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Korištene tehnologije i alati | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Ispitivanje programskog rješenja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Dijagram razmještaja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Upute za puštanje u pogon | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Dnevnik sastajanja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Zaključak i budući rad | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Popis literature | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 # Dijagram pregleda promjena
 
