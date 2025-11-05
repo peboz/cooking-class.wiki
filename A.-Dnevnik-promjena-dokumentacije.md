@@ -1,9 +1,11 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
-|  0.1 | Napravljen predložak  |Ime člana| 30.10.2023 |
-|  0.2 |                       |         |            |
-|      |                       |         |            |
-
+|  0.1 | Dodan predložak | Petar Božanović | 20.10.2025|
+|  0.2 | Napisan opis projektnog zadatka | Sanja Tadić |22.10.2025|
+|  0.3 | Napisana analiza zahtjeva | Sanja Tadić | 22.10.2025 |
+|  0.4 | Dodavanje specifikacija zahtjeva sustava | Sanja Tadić | 29.10.2025 |
+|  0.5 | Ispravak opisa obrazaca uporabe | Lucija Barać | 30.10.2025 |
+|  0.6 | Dodano uređenje specifikacija zahtjeva sustava | Sanja Tadić | 31.10.2025 |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
