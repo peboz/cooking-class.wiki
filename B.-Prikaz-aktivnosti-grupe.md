@@ -51,15 +51,26 @@
 > * provjera detalja i specifikacija autentifikacije
 > * komentiranje dosadašnjeg rada i dogovor oko daljnjih ciljeva
 
+
+
+7. sastanak
+* Datum: 7. studenog 2025.
+* Prisutni: L. Barać, P. Božanović, J. Gale, S. Tadić, I. N. Vidović, T. Vladimir, S. Kendjel
+* Teme
+> * komentiranje dosadašnjeg rada na projektu
+> * dogovor o budućim poslovima
+
+
+
 # Plan rada
 
 | Aktivnost/Komponenta | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 | T10 | T11 | T12 | T13 | Odgovorni |
 | -------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
 |  Organiziranje tima | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
 |  Postavljanje Git-a | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | PB |
-|  Biranje tehnologije | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | PB |
+|  Biranje tehnologije | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | PB |
 |  Pisanje opisa projekta | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | ST |
-|  Pravljenje baze podataka | 0 | 0 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | JG, TV |
+|  Pravljenje baze podataka | 0 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | JG, TV |
 |  ... | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
 
 
@@ -67,15 +78,15 @@
 
 | Aktivnost/Komponenta | LB | PB | JG | ST | INV | TV | Ukupno sati |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-|  Organiziranje tima | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-|  Opis projektnog zadatka | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-|  Funkcionalni zahtjevi | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-|  Opis pojedinih obrazaca | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-|  Dijagram obrazaca | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-|  Sekvencijski dijagrami | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-|  Opis ostalih zahtjeva | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-|  Arhitektura i dizajn sustava | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-|  Baza podataka | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Organiziranje tima | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+|  Opis projektnog zadatka | 0 | 0 | 0 | 2 | 0 | 0 | 2 |
+|  Funkcionalni zahtjevi | 0 | 1 | 0 | 2 | 0 | 0 | 3 |
+|  Opis pojedinih obrazaca | 2 | 0 | 4 | 0 | 1 | 0 | 8 |
+|  Dijagram obrazaca | 0 | 0 | 0 | 3 | 0 | 0 | 3 |
+|  Sekvencijski dijagrami | 0 | 0 | 2 | 0 | 0 | 0 | 2 |
+|  Opis ostalih zahtjeva | 0 | 0 | 0 | 2 | 0 | 0 | 2 |
+|  Arhitektura i dizajn sustava | 0 | 2 | 0 | 0 | 0 | 0 | 2 |
+|  Baza podataka | 0 | 0 | 5 | 0 | 0 | 5 | 10 |
 |  Dijagram razreda | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 |  Dijagram stanja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 |  Dijagram aktivnosti | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
