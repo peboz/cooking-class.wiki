@@ -8,6 +8,9 @@
 |  0.6 | Ispravak opisa obrazaca uporabe | Lucija Barać | 30.10.2025 |
 |  0.7 | Dodano uređenje specifikacija zahtjeva sustava | Sanja Tadić | 31.10.2025 |
 |  0.8 | Ažurirana tablica dnevnika promjene dokumentacije | Ivana Nika Vidović | 5.11.2025 |
+|  0.9 | Napisana Wiki stranica o bazi podataka | Jelena Gale, Tina Vladimir | 6.11.2025 |
+|  0.10 | Ažurirani podatci o specifikaciji zahtjeva sustava | Lucija Barać, Sanja Tadić, Ivana Nika Vidović | 6.11.2025 |
+|  0.11 | Dodan opis arhitekture | Petar Božanović | 6.11.2025 |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
