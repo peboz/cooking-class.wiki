@@ -11,6 +11,8 @@
 |  0.9 | Napisana Wiki stranica o bazi podataka | Jelena Gale, Tina Vladimir | 6.11.2025 |
 |  0.10 | Ažurirani podatci o specifikaciji zahtjeva sustava | Lucija Barać, Sanja Tadić, Ivana Nika Vidović | 6.11.2025 |
 |  0.11 | Dodan opis arhitekture | Petar Božanović | 6.11.2025 |
+|  0.12 | Dodan dijagram baze podataka | Tina Vladimir | 8.11.2025 |
+|  0.13 | Dodan dijagram baze podataka | Sanja Tadić | 11.11.2025 |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
