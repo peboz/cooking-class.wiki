@@ -70,7 +70,9 @@
 |  Postavljanje Git-a | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | PB |
 |  Biranje tehnologije | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | PB |
 |  Pisanje opisa projekta | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | ST |
-|  Pravljenje baze podataka | 0 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | JG, TV |
+|  Izrada baze podataka | 0 | 0 | 6 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | JG, TV |
+|  Izrada backend-a za osnovne funkcije | 0 | 0 | 3 | 3 | 4 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | LB, INV |
+|  Izrada launch i main pagea | 0 | 0 | 0 | 1 | 4 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | LB, INV |
 |  ... | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
 
 
