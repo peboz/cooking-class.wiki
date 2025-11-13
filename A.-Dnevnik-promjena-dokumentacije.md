@@ -13,7 +13,7 @@
 |  0.11 | Dodan opis arhitekture | Petar Božanović | 6.11.2025 |
 |  0.12 | Dodan dijagram baze podataka | Tina Vladimir | 8.11.2025 |
 |  0.13 | Dodan dijagram baze podataka | Sanja Tadić | 11.11.2025 |
-|  0.13 | Ažurirani podatci o opisu arhitekture | Petar Božanović | 13.11.2025 |
+|  0.14 | Ažurirani podatci o opisu arhitekture | Petar Božanović | 13.11.2025 |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
