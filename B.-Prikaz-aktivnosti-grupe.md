@@ -71,7 +71,7 @@
 |  Biranje tehnologije | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | PB |
 |  Pisanje opisa projekta | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | ST |
 |  Izrada baze podataka | 0 | 0 | 6 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | JG, TV |
-|  Izrada backend-a za osnovne funkcije | 0 | 0 | 3 | 3 | 4 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | LB, INV |
+|  Izrada backend-a za osnovne funkcije | 0 | 0 | 3 | 3 | 4 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | PB |
 |  Izrada launch i main pagea | 0 | 0 | 0 | 1 | 4 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | LB, INV |
 |  ... | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
 
@@ -87,7 +87,7 @@
 |  Dijagram obrazaca | 0 | 0 | 0 | 3 | 0 | 0 | 3 |
 |  Sekvencijski dijagrami | 0 | 0 | 2 | 0 | 0 | 0 | 2 |
 |  Opis ostalih zahtjeva | 0 | 0 | 0 | 2 | 0 | 0 | 2 |
-|  Arhitektura i dizajn sustava | 0 | 2 | 0 | 0 | 0 | 0 | 2 |
+|  Arhitektura i dizajn sustava | 0 | 3 | 0 | 0 | 0 | 0 | 3 |
 |  Baza podataka | 0 | 0 | 5 | 0 | 0 | 5 | 10 |
 |  Dijagram razreda | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 |  Dijagram stanja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
