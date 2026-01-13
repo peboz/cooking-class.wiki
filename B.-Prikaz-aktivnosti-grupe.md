@@ -62,6 +62,26 @@
 
 
 
+8. sastanak
+* Datum: 14. studenog 2025.
+* Prisutni: L. Barać, P. Božanović, J. Gale, S. Tadić, I. N. Vidović, T. Vladimir, S. Kendjel
+> * prezentiranje napretka u razvoju funkcionalnosti i dokumentacije
+
+
+9. sastanak
+* Datum: 12. prosinca 2025.
+* Prisutni: L. Barać, P. Božanović, J. Gale, S. Tadić, I. N. Vidović, T. Vladimir, S. Kendjel
+> * podjela bodova za 1. ciklus
+> * komentiranje prvog dijela projekta
+
+
+
+10. sastanak
+* Datum: 19. prosinca 2025.
+* Prisutni: L. Barać, P. Božanović, J. Gale, S. Tadić, I. N. Vidović, T. Vladimir, S. Kendjel
+
+
+
 # Plan rada
 
 | Aktivnost/Komponenta | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 | T10 | T11 | T12 | T13 | Odgovorni |
