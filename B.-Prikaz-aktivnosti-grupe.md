@@ -69,6 +69,14 @@
 
 
 9. sastanak
+* Datum: 10. prosinca 2025.
+* Prisutni: L. Barać, P. Božanović, J. Gale, S. Tadić, I. N. Vidović, T. Vladimir
+> * dogovor o daljnoj raspodjeli posla
+> * definiranje internih rokova
+
+
+
+10. sastanak
 * Datum: 12. prosinca 2025.
 * Prisutni: L. Barać, P. Božanović, J. Gale, S. Tadić, I. N. Vidović, T. Vladimir, S. Kendjel
 > * podjela bodova za 1. ciklus
