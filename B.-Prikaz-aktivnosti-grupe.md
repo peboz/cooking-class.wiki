@@ -118,15 +118,15 @@
 |  Arhitektura i dizajn sustava | 0 | 3 | 0 | 0 | 0 | 0 | 3 |
 |  Baza podataka | 0 | 0 | 5 | 0 | 0 | 5 | 10 |
 |  Dijagram razreda | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-|  Dijagram stanja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-|  Dijagram aktivnosti | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-|  Dijagram komponenti | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-|  Korištene tehnologije i alati | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Dijagram stanja | 0 | 0 | 0 | 0 | 0 | 10 | 10 |
+|  Dijagram aktivnosti | 0 | 0 | 10 | 0 | 0 | 0 | 10 |
+|  Dijagram komponenti | 0 | 0 | 0 | 0 | 0 | 3 | 3 |
+|  Korištene tehnologije i alati | 0 | 0 | 5 | 0 | 0 | 0 | 5 |
 |  Ispitivanje programskog rješenja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-|  Dijagram razmještaja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Dijagram razmještaja | 0 | 0 | 3 | 0 | 0 | 0 | 3 |
 |  Upute za puštanje u pogon | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 |  Dnevnik sastajanja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-|  Zaključak i budući rad | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Zaključak i budući rad | 0 | 0 | 2 | 0 | 0 | 0 | 2 |
 |  Popis literature | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 # Dijagram pregleda promjena
