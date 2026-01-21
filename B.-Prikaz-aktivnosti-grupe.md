@@ -83,6 +83,13 @@
 > * komentiranje prvog dijela projekta
 
 
+11. sastanak
+* Datum: 16. siječnja 2026.
+* Prisutni: L. Barać, P. Božanović, J. Gale, S. Tadić, I. N. Vidović, T. Vladimir, S. Kendjel
+> * prezentacija napretka nakon 1. predaje
+> * analiza funkcionalnosti koje još nisu implementirane
+> * definiranje i utvrđivanje završnih faza projekta
+
 # Plan rada
 
 | Aktivnost/Komponenta | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 | T10 | T11 | T12 | T13 | Odgovorni |
