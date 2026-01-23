@@ -9,16 +9,18 @@
 |  0.7 | Dodano uređenje specifikacija zahtjeva sustava | Sanja Tadić | 31.10.2025 |
 |  0.8 | Ažurirana tablica dnevnika promjene dokumentacije | Ivana Nika Vidović | 5.11.2025 |
 |  0.9 | Napisana Wiki stranica o bazi podataka | Jelena Gale, Tina Vladimir | 6.11.2025 |
-|  0.10 | Ažurirani podatci o specifikaciji zahtjeva sustava | Lucija Barać, Sanja Tadić, Ivana Nika Vidović | 6.11.2025 |
-|  0.11 | Dodan opis arhitekture | Petar Božanović | 6.11.2025 |
-|  0.12 | Dodan dijagram baze podataka | Tina Vladimir | 8.11.2025 |
-|  0.13 | Dodan dijagram baze podataka | Sanja Tadić | 11.11.2025 |
-|  0.14 | Ažurirani podatci o opisu arhitekture | Petar Božanović | 13.11.2025 |
-
-* ovo treba biti vidljivo u samoj dinamici promjena repozitorija
-
-> Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima.  Štoviše, odbačene promjene također su uključene u povijest promjena.
->
-> Zašto? Olakšano praćenje ključnim dionicima. 
->
-> 
+|  1.0 | Ažurirani podatci o specifikaciji zahtjeva sustava | Lucija Barać, Sanja Tadić, Ivana Nika Vidović | 6.11.2025 |
+|  1.1 | Dodan opis arhitekture | Petar Božanović | 6.11.2025 |
+|  1.2 | Dodan dijagram baze podataka | Tina Vladimir | 8.11.2025 |
+|  1.3 | Dodan dijagram baze podataka | Sanja Tadić | 11.11.2025 |
+|  1.4 | Ažurirani podatci o opisu arhitekture | Petar Božanović | 13.11.2025 |
+|1.5| Dodani dijagrami aktivnosti | Jelena Gale | 18.12.2025|
+|1.6| Dodan dijagram razmještaja | Jelena Gale | 18.12.2025|
+|1.7|Dodani dijagrami stanja| Tina Vladimir|9.1.2026 |
+|1.8| Napisan zaključak i budući rad| Jelena Gale| 15.1.2026 |
+|1.9|Napisan opis tehnologija za implementaciju aplikacije|Jelena Gale|20.1.2026|
+|2.0|Ažuriran prikaz aktivnosti grupe|Sanja Tadić|21.1.2026|
+|2.1|Dodan dijagram razmještaja| Tina Vladimir|22.1.2026|
+|2.2| Napisani detalji o ispitivanju programskog rješenja | Petar Božanović| 23.11.2026|
+|2.3 | Dodane upute za puštanje u pogon|Petar Božanović| 23.1.2026|
+|2.4|Ažuriran prikaz aktivnosti grupe|Jelena Gale|23.1.2026
