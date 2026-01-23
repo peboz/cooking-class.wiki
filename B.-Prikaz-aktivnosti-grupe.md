@@ -139,6 +139,4 @@ Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kra
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+Najveći izazov tijekom izrade projekta bio je manjak prethodnog znanja članova tima o korištenim alatima i tehnologijama. Taj je problem uspješno prevladan timskom suradnjom, međusobnim dijeljenjem znanja i zajedničkim rješavanjem zadataka, što je omogućilo postupno napredovanje i uspješnu realizaciju projekta.
