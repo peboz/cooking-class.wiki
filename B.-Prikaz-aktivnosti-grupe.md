@@ -134,8 +134,9 @@
 |  Popis literature | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 # Dijagram pregleda promjena
+<img width="1000" alt="Commits over time(1)" src="https://github.com/user-attachments/assets/aed4e773-1d65-41da-a661-0f9a669302bd" />
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom na stavku Contributors.
+
 
 # Kjučni izazovi i rješenja
 
