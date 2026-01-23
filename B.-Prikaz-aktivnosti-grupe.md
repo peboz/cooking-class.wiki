@@ -126,10 +126,10 @@
 |  Dijagram aktivnosti | 0 | 0 | 10 | 0 | 0 | 0 | 10 |
 |  Dijagram komponenti | 0 | 0 | 0 | 0 | 0 | 3 | 3 |
 |  Korištene tehnologije i alati | 0 | 0 | 5 | 0 | 0 | 0 | 5 |
-|  Ispitivanje programskog rješenja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Ispitivanje programskog rješenja | 0 | 3 | 0 | 0 | 0 | 0 | 3 |
 |  Dijagram razmještaja | 0 | 0 | 3 | 0 | 0 | 0 | 3 |
-|  Upute za puštanje u pogon | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-|  Dnevnik sastajanja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  Upute za puštanje u pogon | 0 | 1 | 0 | 0 | 0 | 0 | 1 |
+|  Dnevnik sastajanja | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
 |  Zaključak i budući rad | 0 | 0 | 2 | 0 | 0 | 0 | 2 |
 |  Popis literature | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
